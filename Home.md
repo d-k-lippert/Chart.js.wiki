@@ -46,3 +46,11 @@ npm install chart.js
 ```
 or through cdn or jsDelivr.
 
+## Is the project in a development phase or a maintenance/evolution phase?
+
+Chart.js is fully functional and actively used in many different platforms across the web. However, it's always evolving and adding new features, so it's currently in a maintenance/evolution phase
+
+## Are there many issues to fix?
+
+Currently, there are 340 issues reported on the GitHub repository
+
