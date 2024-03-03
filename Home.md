@@ -1,6 +1,5 @@
 # Chart.js - Description
-![image](https://github.com/d-k-lippert/chartjs/assets/51745385/fa9ab520-159d-43f9-9982-fc9a5a927600)
-
+![image](https://github.com/d-k-lippert/Chart.js/assets/51745385/13e8ded4-7b9b-445d-b2bd-48db159d84c2)
 ## What is Chart.js?
 Chart.js is a simple but flexible JavaScript charting library for the modern web. It provides a set of 8 frequently used chart types, plugins, and customization options. The supported chart types are the following:
 1. Area
@@ -17,17 +16,17 @@ Chart.js can also be customized with plugins allowing to add for example: annota
 
 ## How alive is the project?
 Chart.js started already in 03/2013 and has still a active community
-![image](https://github.com/d-k-lippert/chartjs/assets/51745385/a3fb8379-a322-4adc-9850-fdac1bb71637)
+![image](https://github.com/d-k-lippert/Chart.js/assets/51745385/6dea86e6-8ab8-4486-81a2-09d30ab45fee)
 As of date it has 63.1k stars on github, 1.4k watching and 11.8k forks
-![image](https://github.com/d-k-lippert/chartjs/assets/51745385/7d6209df-a5f1-4039-aa4e-d1ce3b6fb4b0)
+![image](https://github.com/d-k-lippert/Chart.js/assets/51745385/3228232c-e1ad-409d-bf07-8cda04450b2b)
 
-The last commit done to the library was done 3 days ago, meaning there is a active community.
+The last commit done to the library was done 4 days ago, meaning there is a active community.
 
-![image](https://github.com/d-k-lippert/chartjs/assets/51745385/630b6fa2-f188-47c7-8184-83d036bb660f)
+![image](https://github.com/d-k-lippert/Chart.js/assets/51745385/1a94109e-d3c9-48aa-9c15-ce350be27326)
 
 Currently there are 482 contributors and there is a Discord-Channel dedicated to the contribution to Chart.js (https://discord.com/invite/HxEguTK6av)
 
-![image](https://github.com/d-k-lippert/chartjs/assets/51745385/ed740847-1723-4d52-bfb4-d2f40a0d88b3)
+![image](https://github.com/d-k-lippert/Chart.js/assets/51745385/cea1d85b-a853-442a-ab55-f8b57a45beee)
 
 ## How important is Chart.js?
 Chart.js is currently the most popular data visualization library for JavaScript with 64.1k stars on github, meaning it is used widely, has Typescript support and even Framework support for react, angular, vue and svelte.
@@ -38,7 +37,7 @@ Chart.js really shines when we need to visualize data. It renders chart elements
 ## Which technologies are involved?
 Chart.js is mostly built with JavaScript and TypeScript.
 
-![image](https://github.com/d-k-lippert/chartjs/assets/51745385/cc7f8edb-f038-4757-9bd4-d34dd8325957)
+![image](https://github.com/d-k-lippert/Chart.js/assets/51745385/e0ad848d-3eda-400f-976a-93a4971852a0)
 
 It can be easily installed via 
 ```bash
