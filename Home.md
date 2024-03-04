@@ -51,5 +51,5 @@ Chart.js is fully functional and actively used in many different platforms acros
 
 ## Are there many issues to fix?
 
-Currently, there are 340 issues reported on the GitHub repository
+Currently, there are [340 issues](https://github.com/chartjs/Chart.js/issues) reported on the GitHub repository
 
